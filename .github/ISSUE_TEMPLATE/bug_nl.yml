@@ -1,0 +1,81 @@
+name: Bugmelding (Nederlands)
+description: Meld een fout of onverwacht gedrag
+title: "[Bug]: "
+labels: ["bug", "needs-triage", "NL"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bedankt voor je melding! Controleer eerst even of de bug nog niet gemeld is.
+        **Zet geen wachtwoorden of persoonlijke gegevens in dit formulier.**
+
+  - type: textarea
+    id: samenvatting
+    attributes:
+      label: Wat gaat er mis?
+      description: Beschrijf kort het probleem.
+    validations:
+      required: true
+
+  - type: textarea
+    id: stappen
+    attributes:
+      label: Stappen om te reproduceren
+      placeholder: |
+        1. Ga naar ...
+        2. Klik op ...
+        3. Zie de fout
+    validations:
+      required: true
+
+  - type: textarea
+    id: verwacht
+    attributes:
+      label: Verwacht gedrag
+    validations:
+      required: true
+
+  - type: textarea
+    id: werkelijk
+    attributes:
+      label: Werkelijk gedrag
+      description: Wat gebeurt er in plaats daarvan? Plak eventuele foutmeldingen of screenshots.
+    validations:
+      required: true
+
+  - type: input
+    id: versie
+    attributes:
+      label: Versie
+      placeholder: "bijv. 1.4.2"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: omgeving
+    attributes:
+      label: Besturingssysteem / platform
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - iOS
+        - Android
+        - Anders
+    validations:
+      required: true
+
+  - type: dropdown
+    id: ernst
+    attributes:
+      label: Hoe ernstig is het voor jou?
+      options:
+        - Blokkeert me volledig
+        - Hinderlijk, maar er is een omweg
+        - Kleine ergernis
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Aanvullende informatie
+      description: Logs, browser, andere context.
