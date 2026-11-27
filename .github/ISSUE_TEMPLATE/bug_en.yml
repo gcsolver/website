@@ -1,0 +1,81 @@
+name: Bug report (English)
+description: Report an error or unexpected behavior
+title: "[Bug]: "
+labels: ["bug", "needs-triage", "EN"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your report! Please check first whether this bug has already been reported.
+        **Do not include passwords or personal data in this form.**
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What went wrong?
+      description: Briefly describe the problem.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to ...
+        2. Click on ...
+        3. See the error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happens instead? Paste any error messages or screenshots.
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: "e.g. 1.4.2"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Operating system / platform
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - iOS
+        - Android
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: How severe is it for you?
+      options:
+        - Completely blocks me
+        - Annoying, but there is a workaround
+        - Minor annoyance
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional information
+      description: Logs, browser, other context.
